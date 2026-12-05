@@ -171,4 +171,3 @@ uvicorn app.main:app --host 127.0.0.1 --port 8000
 
 Check readiness from another PowerShell terminal with `Invoke-RestMethod http://127.0.0.1:8000/health`. The API exposes `/`, `/health`, `/info`, `/predict/eta`, `/predict/cancel-risk`, and `/support/ask`. Models load once at startup; model and prediction logs exclude request bodies and entity identifiers.
 
-The workspace has no `.git` directory, so commit history, branch status, and a fresh Git checkout could not be verified here; do not infer or fabricate commit dates.

@@ -1,0 +1,11 @@
+{
+  "threshold": 0.1,
+  "positive_class": 1,
+  "positive_class_meaning": "order cancelled",
+  "selection_method": "Minimum business cost on stratified five-fold out-of-fold training probabilities; sweep 0.05 to 0.95 by 0.01.",
+  "false_negative_cost_inr": 120.0,
+  "false_positive_cost_inr": 15.0,
+  "training_oof_cost_inr_per_1000_orders": 5673.599498327759,
+  "selected_approach": "Logistic regression",
+  "training_csv_sha256": "6562cc15e32b27fb224cf0a0f5969257d14c6c5bbd044721afbdfeaa6167a411"
+}

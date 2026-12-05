@@ -1,0 +1,42 @@
+[
+  {
+    "question_id": "near_01",
+    "scope": "near-domain",
+    "question": "Do you deliver food to London?"
+  },
+  {
+    "question_id": "near_02",
+    "scope": "near-domain",
+    "question": "Can I change the restaurant after I have placed my order?"
+  },
+  {
+    "question_id": "near_03",
+    "scope": "near-domain",
+    "question": "What dishes are currently on the menu at the Bengaluru restaurant?"
+  },
+  {
+    "question_id": "near_04",
+    "scope": "near-domain",
+    "question": "Can I reserve a table at this restaurant for tonight?"
+  },
+  {
+    "question_id": "far_01",
+    "scope": "far-domain",
+    "question": "What is the capital of France?"
+  },
+  {
+    "question_id": "far_02",
+    "scope": "far-domain",
+    "question": "How do I solve a quadratic equation?"
+  },
+  {
+    "question_id": "far_03",
+    "scope": "far-domain",
+    "question": "Will it rain in Bengaluru next Sunday?"
+  },
+  {
+    "question_id": "far_04",
+    "scope": "far-domain",
+    "question": "How can I renew my passport?"
+  }
+]
